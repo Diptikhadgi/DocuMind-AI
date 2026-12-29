@@ -33,6 +33,8 @@ The platform also provides retrieval analytics and AI answer evaluation to asses
 
 DocuMind AI follows a Retrieval-Augmented Generation pipeline.
 
+![DocuMind AI RAG Architecture](assets/architecture.png)
+
 ### Document Ingestion Pipeline
 
 1. User uploads a PDF document.
