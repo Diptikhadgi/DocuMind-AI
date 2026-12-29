@@ -1,0 +1,50 @@
+{
+  "benchmark_name": "DocuMind AI Retrieval Benchmark",
+  "top_k": 5,
+  "queries": [
+    {
+      "question": "What programming languages does Dipti know?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_2"
+      ]
+    },
+    {
+      "question": "Where did Dipti complete her internship?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_3"
+      ]
+    },
+    {
+      "question": "Which company employed Dipti as an intern?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_3"
+      ]
+    },
+    {
+      "question": "What is Dipti's work experience?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_1",
+        "Dipti_Khadgi_Resume.pdf_chunk_3",
+        "Dipti_Khadgi_Resume.pdf_chunk_4"
+      ]
+    },
+    {
+      "question": "Explain the Warehouse Inventory Dashboard project.",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_5"
+      ]
+    },
+    {
+      "question": "What certifications does Dipti have?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_8"
+      ]
+    },
+    {
+      "question": "What is Dipti's educational qualification?",
+      "relevant_chunk_ids": [
+        "Dipti_Khadgi_Resume.pdf_chunk_7"
+      ]
+    }
+  ]
+}

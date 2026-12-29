@@ -1,0 +1,10 @@
+
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Ignore generated vector databases and backups
+data/chroma_db/
+data/chroma_db_backup/
+data/chroma_db_backup_2/

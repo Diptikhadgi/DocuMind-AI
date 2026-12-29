@@ -1,0 +1,7 @@
+streamlit
+google-genai
+chromadb
+pypdf
+python-dotenv
+langchain
+langchain-text-splittersrank-bm25
