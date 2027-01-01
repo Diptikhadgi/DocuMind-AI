@@ -576,6 +576,7 @@ elif page == "AI Chat":
                     f"Unable to generate answer: {error}"
                 )
 
+
 # ---------------- BENCHMARKS ----------------
 
 elif page == "Benchmarks":
@@ -597,9 +598,7 @@ elif page == "Benchmarks":
     col1.metric("Benchmark Dataset", "7 Queries")
     col2.metric("Evaluation Modes", "K = 3 and K = 5")
 
-    st.caption(
-        f"Dataset: {DEFAULT_DATASET}"
-    )
+    st.caption(f"Dataset: {DEFAULT_DATASET}")
 
     if st.button(
         "🚀 Run Retrieval Benchmark",
@@ -609,14 +608,12 @@ elif page == "Benchmarks":
         try:
 
             if not DEFAULT_DATASET.exists():
-
                 st.error(
                     f"Benchmark dataset not found: {DEFAULT_DATASET}"
                 )
                 st.stop()
 
             if store.collection.count() == 0:
-
                 st.warning(
                     "No documents found in the vector database. "
                     "Please process the benchmark document first."
@@ -657,11 +654,12 @@ elif page == "Benchmarks":
             st.error(
                 f"Benchmark execution failed: {error}"
             )
+
     # ---------------- DISPLAY RESULTS ----------------
 
-benchmark = st.session_state.benchmark_results
+    benchmark = st.session_state.benchmark_results
 
-if benchmark:
+    if benchmark:
 
         summary_k3 = benchmark["k3"]
         summary_k5 = benchmark["k5"]
@@ -703,7 +701,8 @@ if benchmark:
         )
 
         st.caption(
-            f"Results calculated using {selected_summary['total_queries']} benchmark queries."
+            f"Results calculated using "
+            f"{selected_summary['total_queries']} benchmark queries."
         )
 
         # ---------------- K COMPARISON ----------------
@@ -773,26 +772,18 @@ if benchmark:
                 "K = 5"
             )
 
-else:
+    else:
 
-    st.info(
-        "Click 'Run Retrieval Benchmark' to calculate "
-        "actual retrieval performance."
-    )
+        st.info(
+            "Click 'Run Retrieval Benchmark' to calculate "
+            "actual retrieval performance."
+        )
 
-    if st.button(
-    "🚀 Run Retrieval Benchmark",
-    use_container_width=True,
-    key="run_retrieval_benchmark"
-):
+        st.markdown("### Available Evaluation Metrics")
 
-        st.rerun()
+        col1, col2, col3, col4 = st.columns(4)
 
-    st.markdown("### Available Evaluation Metrics")
-
-    col1, col2, col3, col4 = st.columns(4)
-
-    col1.metric("Precision@K", "—")
-    col2.metric("Recall@K", "—")
-    col3.metric("MRR", "—")
-    col4.metric("Hit Rate@K", "—")
+        col1.metric("Precision@K", "—")
+        col2.metric("Recall@K", "—")
+        col3.metric("MRR", "—")
+        col4.metric("Hit Rate@K", "—")

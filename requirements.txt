@@ -1,7 +1,11 @@
+
 streamlit
+pandas
 google-genai
 chromadb
 pypdf
 python-dotenv
+sentence-transformers
 langchain
-langchain-text-splittersrank-bm25
+langchain-text-splitters
+rank-bm25
